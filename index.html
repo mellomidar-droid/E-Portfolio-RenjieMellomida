@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renjie P. Mellomida - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo-section">
+                    <img src="logo.png" alt="Renjie Logo" class="logo-img">
+                    <a href="#home" class="logo-text">R.M.</a>
+                </div>
+                <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+                <label for="menu-toggle" class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#hobbies" class="nav-link">Hobbies</a></li>
+                    <li><a href="#resources" class="nav-link">Resources</a></li>
+                    <li><a href="#contact" class="nav-link contact-btn">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <div class="badge">FUTURE IT PROFESSIONAL</div>
+                    <h1 class="hero-title">Hello, I'm<br><span class="highlight">Renjie Mellomida</span></h1>
+                    <p class="hero-description">
+                        I'm a BS Information Technology student passionate about technology and computer skills. 
+                        I strive to build innovative solutions through carefully crafted code and user-centric design.
+                    </p>
+                    <a href="#contact" class="cta-button">Say Hello!</a>
+
+                    <input type="checkbox" id="cert-toggle" class="stat-toggle">
+                    <input type="checkbox" id="skills-toggle" class="stat-toggle">
+                    <input type="checkbox" id="hobbies-toggle" class="stat-toggle">
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <label for="cert-toggle" class="stat-label">
+                                <span class="stat-number">CSS-NC II</span>
+                                <span class="stat-text">Certified</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="stat-details cert-modal">
+                        <label for="cert-toggle" class="modal-backdrop"></label>
+                        <div class="stat-content cert-content">
+                            <label for="cert-toggle" class="close-btn">&#x2715;</label>
+                            <h2>Certification</h2>
+                            <div class="detail-item">
+                                <h3>Computer System Servicing NC II</h3>
+                                <p>Certified in computer hardware troubleshooting, maintenance, and repair</p>
+                            </div>
+                            <div class="cert-image-wrapper">
+                                <img src="image/nc2.jpg" alt="CSS NC II Certificate" class="cert-image">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stat-details skills-modal">
+                        <label for="skills-toggle" class="modal-backdrop"></label>
+                        <div class="stat-content">
+                            <label for="skills-toggle" class="close-btn">&#x2715;</label>
+                            <h2>My Skills</h2>
+                            <div class="detail-item">
+                                <h3>&#x1F4BB; Programming</h3>
+                                <p>Python / Introductory Coding Concepts</p>
+                            </div>
+                            <div class="detail-item">
+                                <h3>&#x1F527; Computer Servicing</h3>
+                                <p>CSS-NC II Certified</p>
+                            </div>
+                            <div class="detail-item">
+                                <h3>&#x1F5A5;&#xFE0F; Hardware Troubleshooting</h3>
+                                <p>Computer Hardware Diagnostics &amp; Repair</p>
+                            </div>
+                            <div class="detail-item">
+                                <h3>&#x2699;&#xFE0F; Software Management</h3>
+                                <p>Installation &amp; Configuration</p>
+                            </div>
+                            <div class="detail-item">
+                                <h3>&#x1F310; Networking</h3>
+                                <p>LAN Setup, Cable Management, IP Addressing</p>
+                            </div>
+                            <div class="detail-item">
+                                <h3>&#x1FA9F; OS Installation</h3>
+                                <p>Windows Operating Systems</p>
+                            </div>
+                            <div class="detail-item">
+                                <h3>&#x1F30D; Web Concepts</h3>
+                                <p>Basic Web &amp; Technology Fundamentals</p>
+                            </div>
+                            <div class="detail-item">
+                                <h3>&#x1F4CA; Office Applications</h3>
+                                <p>Word, PowerPoint, Excel</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stat-details hobbies-modal">
+                        <label for="hobbies-toggle" class="modal-backdrop"></label>
+                        <div class="stat-content cert-content">
+                            <label for="hobbies-toggle" class="close-btn">&#x2715;</label>
+                            <h2>Certification</h2>
+                            <div class="detail-item">
+                                <h3>Computer System Servicing NC II</h3>
+                                <p>Certified in computer hardware troubleshooting, maintenance, and repair</p>
+                            </div>
+                            <div class="cert-image-wrapper">
+                                <img src="image/nc2.jpg" alt="CSS NC II Certificate" class="cert-image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-right">
+                    <div class="profile-card">
+                        <img src="image/profile.png" alt="Renjie Mellomida - IT Student" class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>
+                    I come from a background that strongly values education, continuous learning, and personal development. I consider myself a patient, hardworking, 
+                    and responsible individual who is always eager to expand my knowledge and develop new skills.
+                </p>
+                <p>
+                    I possess strong time management abilities, collaborate effectively within team environments, and adapt quickly to new tasks and challenges. 
+                    I chose to pursue a program in Information Technology because of my genuine interest in working with computers and my desire to understand how 
+                    technology can be leveraged to solve real-world problems and improve efficiency.
+                </p>
+                <p>
+                    Outside of my academic pursuits, I enjoy playing basketball and badminton. These activities not only help me maintain an active and healthy 
+                    lifestyle but also contribute to a balanced approach between work and personal life.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section education-section" id="education">
+        <div class="container">
+            <h2 class="section-title">Education Background</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="card-header">
+                        <div class="icon">&#x1F393;</div>
+                        <h3>Senior High School</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="emphasis">Information Communication Technology (ICT)</p>
+                        <p class="school-name">
+                            <a href="https://www.facebook.com/Smainhs98" target="_blank" rel="noopener">
+                                San Martin Agro-Industrial National High School
+                            </a>
+                        </p>
+                    </div>
+                </div>
+                <div class="education-card">
+                    <div class="card-header">
+                        <div class="icon">&#x1F393;</div>
+                        <h3>College</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="emphasis">Bachelor of Science in Information Technology (BSIT)</p>
+                        <p class="school-name">
+                            <a href="https://www.facebook.com/sanisidrocollegeofficial" target="_blank" rel="noopener">
+                                San Isidro College
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills &amp; Expertise</h2>
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <div class="skill-icon">&#x1F4BB;</div>
+                    <h3>Programming</h3>
+                    <p>Python / Introductory Coding Concepts</p>
+                    <div class="skill-rating">
+                        <div class="skill-rating-header">
+                            <span class="skill-level-label">Proficiency</span>
+                            <span class="skill-percent">55%</span>
+                        </div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--target-width: 55%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">&#x1F527;</div>
+                    <h3>Computer Servicing</h3>
+                    <p>CSS-NC II Certified</p>
+                    <div class="skill-rating">
+                        <div class="skill-rating-header">
+                            <span class="skill-level-label">Proficiency</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--target-width: 70%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">&#x1F5A5;&#xFE0F;</div>
+                    <h3>Hardware Troubleshooting</h3>
+                    <p>Computer Hardware Diagnostics &amp; Repair</p>
+                    <div class="skill-rating">
+                        <div class="skill-rating-header">
+                            <span class="skill-level-label">Proficiency</span>
+                            <span class="skill-percent">65%</span>
+                        </div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--target-width: 65%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">&#x2699;&#xFE0F;</div>
+                    <h3>Software Management</h3>
+                    <p>Installation &amp; Configuration</p>
+                    <div class="skill-rating">
+                        <div class="skill-rating-header">
+                            <span class="skill-level-label">Proficiency</span>
+                            <span class="skill-percent">68%</span>
+                        </div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--target-width: 68%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">&#x1F310;</div>
+                    <h3>Networking</h3>
+                    <p>LAN Setup, Cable Management, IP Addressing</p>
+                    <div class="skill-rating">
+                        <div class="skill-rating-header">
+                            <span class="skill-level-label">Proficiency</span>
+                            <span class="skill-percent">60%</span>
+                        </div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--target-width: 60%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">&#x1FA9F;</div>
+                    <h3>OS Installation</h3>
+                    <p>Windows Operating Systems</p>
+                    <div class="skill-rating">
+                        <div class="skill-rating-header">
+                            <span class="skill-level-label">Proficiency</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--target-width: 70%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">&#x1F30D;</div>
+                    <h3>Web Concepts</h3>
+                    <p>Basic Web &amp; Technology Fundamentals</p>
+                    <div class="skill-rating">
+                        <div class="skill-rating-header">
+                            <span class="skill-level-label">Proficiency</span>
+                            <span class="skill-percent">50%</span>
+                        </div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--target-width: 50%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">&#x1F4CA;</div>
+                    <h3>Office Applications</h3>
+                    <p>Word, PowerPoint, Excel</p>
+                    <div class="skill-rating">
+                        <div class="skill-rating-header">
+                            <span class="skill-level-label">Proficiency</span>
+                            <span class="skill-percent">65%</span>
+                        </div>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--target-width: 65%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section hobbies-section" id="hobbies">
+        <div class="container">
+            <h2 class="section-title">Hobbies &amp; Interests</h2>
+            <div class="hobbies-grid">
+                <div class="hobby-card">
+                    <div class="hobby-icon">&#x1F3F8;</div>
+                    <h3>Badminton &amp; Basketball</h3>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">&#x1F3CD;&#xFE0F;</div>
+                    <h3>Riding Motor</h3>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">&#x1F3AE;</div>
+                    <h3>Online Gaming</h3>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">&#x1F4BB;</div>
+                    <h3>Learning to Code</h3>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">&#x1F3B5;</div>
+                    <h3>Listening to Music</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section resources-section" id="resources">
+        <div class="container">
+            <h2 class="section-title">Learning Resources</h2>
+            <p class="section-subtitle">My favorite educational websites for continuous learning</p>
+            <div class="resources-grid">
+                <a href="https://www.w3schools.com" target="_blank" rel="noopener" class="resource-card">
+                    <div class="resource-icon">&#x1F4DA;</div>
+                    <h3>W3Schools</h3>
+                    <p>Web Development Tutorials</p>
+                </a>
+                <a href="https://www.geeksforgeeks.org/" target="_blank" rel="noopener" class="resource-card">
+                    <div class="resource-icon">&#x1F680;</div>
+                    <h3>GeeksforGeeks</h3>
+                    <p>Programming &amp; CS Fundamentals</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Feel free to reach out for collaborations or just a friendly chat</p>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">&#x1F4F1;</div>
+                    <h3>Phone</h3>
+                    <p>09650959955</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">&#x1F4E7;</div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:mellomidarenj@gmail.com">mellomidarenj@gmail.com</a></p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">&#x1F464;</div>
+                    <h3>Facebook</h3>
+                    <p><a href="https://www.facebook.com/profile.php?id=YOUR_ID" target="_blank" rel="noopener">Renjie Mellomida</a></p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">&#x1F4F8;</div>
+                    <h3>Instagram</h3>
+                    <p><a href="https://www.instagram.com/mlmd.renj" target="_blank" rel="noopener">@mlmd.renj</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy;IT106_MELLOMIDA.</p>
+        </div>
+    </footer>
+
+    <script>
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', function () {
+                navLinks.forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        const sections = document.querySelectorAll('section[id]');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === '#' + entry.target.id) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }, { threshold: 0.4 });
+
+        sections.forEach(section => observer.observe(section));
+
+        const skillBars = document.querySelectorAll('.skill-bar-fill');
+        const barObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, { threshold: 0.3 });
+
+        skillBars.forEach(bar => barObserver.observe(bar));
+    </script>
+</body>
+</html>
